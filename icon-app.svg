@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- App icon: Centered scene with massive but shorter red lock -->
+  
+  <defs>
+    <!-- Gradients for polished look -->
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#8FC5E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5B9BD5;stop-opacity:1" />
+    </radialGradient>
+    
+    <linearGradient id="menuBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F8F9FA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E9ECEF;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="lockBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CC0000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Menu bar - centered in icon, bigger -->
+  <rect x="40" y="360" width="944" height="200" rx="100" fill="url(#menuBar)" stroke="#D6D6D6" stroke-width="12"/>
+  
+  <!-- Menu bar shadow -->
+  <ellipse cx="512" cy="580" rx="470" ry="25" fill="#000000" opacity="0.2"/>
+  
+  <!-- Menu items - Apple logo + menu items as rounded rectangles -->
+  <g opacity="0.8">
+    <!-- Apple logo (leftmost, stays as circle) -->
+    <circle cx="130" cy="460" r="25" fill="#666"/>
+    
+    <!-- Menu items as rounded rectangles (width: 2x height, radius: half height) -->
+    <!-- Left side menu items -->
+    <rect x="185" y="435" width="50" height="50" rx="25" fill="#666"/>
+    <rect x="265" y="435" width="50" height="50" rx="25" fill="#666"/>
+    <rect x="345" y="435" width="50" height="50" rx="25" fill="#666"/>
+    
+    <!-- Right side menu items -->
+    <rect x="629" y="435" width="50" height="50" rx="25" fill="#666"/>
+    <rect x="709" y="435" width="50" height="50" rx="25" fill="#666"/>
+    <rect x="789" y="435" width="50" height="50" rx="25" fill="#666"/>
+    <rect x="869" y="435" width="50" height="50" rx="25" fill="#666"/>
+  </g>
+  
+  <!-- Massive but shorter RED padlock - perfectly centered, bigger -->
+  <g transform="translate(512, 460)">
+    <!-- Lock shackle - thicker but same proportions, bigger -->
+    <path d="M-170 -30 L-170 -140 C-170 -230 -90 -300 0 -300 C90 -300 170 -230 170 -140 L170 -30" 
+          fill="none" stroke="#FF0000" stroke-width="70" stroke-linecap="round"/>
+    
+    <!-- Lock body - more square (pulled down), bigger -->
+    <rect x="-210" y="-30" width="420" height="320" rx="35" fill="url(#lockBody)" stroke="#990000" stroke-width="12"/>
+    
+    <!-- Keyhole - adjusted for new body height, bigger -->
+    <circle cx="0" cy="110" r="50" fill="#FFB3B3"/>
+    <rect x="-25" y="110" width="50" height="85" rx="25" fill="#FFB3B3"/>
+    
+    <!-- Lock highlight for 3D effect, bigger -->
+    <rect x="-180" y="0" width="360" height="50" rx="25" fill="#FF6666" opacity="0.4"/>
+    
+    <!-- Side details on lock - proportionally spaced, bigger -->
+    <circle cx="-140" cy="60" r="15" fill="#990000"/>
+    <circle cx="140" cy="60" r="15" fill="#990000"/>
+  </g>
+  
+  <!-- Subtle outer glow for rounded square -->
+  <rect x="6" y="6" width="1012" height="1012" rx="174" ry="174" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.1"/>
+  
+  <!-- Shadow under lock for depth - adjusted for bigger lock -->
+  <ellipse cx="512" cy="810" rx="200" ry="35" fill="#000000" opacity="0.25"/>
+</svg>

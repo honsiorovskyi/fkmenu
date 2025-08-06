@@ -8,6 +8,9 @@ You can prevent the app from doing it by holding Cmd, Alt or Fn when you're movi
 
 ## Usage
 
+Two versions available:
+
+### Command-line version (original)
 Very simple:
 
 * Install Xcode
@@ -22,6 +25,25 @@ fkmenu
 tmux new -d fkmenu
 ```
 
+### GUI version (new Cocoa app with system tray)
+For those who prefer a GUI with a system tray icon:
+
+* Install Xcode
+* Clone the repo  
+* Run:
+```
+make app
+make run-app
+```
+
+The GUI version provides:
+- System tray icon with "FK" text
+- Right-click context menu with Quit option
+- Same mouse blocking functionality as the command-line version
+- Runs as an accessory app (won't appear in dock)
+
 ## GUI vs no-GUI
 
-This is a terminal application because I really don't like all those Apple tools to make GUI, and neither I want to learn them. For me just `tmux`ing it is enough. If you want GUI — you're welcome to ~steal this code~ for the repo and do whatever you want with it :)
+~~This is a terminal application because I really don't like all those Apple tools to make GUI, and neither I want to learn them. For me just `tmux`ing it is enough. If you want GUI — you're welcome to ~steal this code~ for the repo and do whatever you want with it :)~~
+
+Now we have both! The original terminal application is still available, plus a new Cocoa-based GUI version with a system tray icon and context menu, inspired by the FloatClock project structure.

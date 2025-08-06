@@ -3,4 +3,6 @@
 
 /fkmenu
 /fkmenu-arm64
-/fkmenu-x86_64
+/fkmenu-x86_64build
+.DS_Store
+build

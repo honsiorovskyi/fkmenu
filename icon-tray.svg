@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tray icon: Higher rounded menubar, boxier lock, proper keyhole -->
+  
+  <defs>
+    <mask id="holes">
+      <!-- White = visible, black = hole -->
+      <rect x="0" y="0" width="64" height="64" fill="white"/>
+      <!-- Menu bar holes -->
+      <circle cx="7" cy="33" r="2" fill="black"/>
+      <circle cx="57" cy="33" r="2" fill="black"/>
+      <!-- Simple keyhole shape - properly positioned in lock body -->
+      <circle cx="32" cy="42" r="2.5" fill="black"/>
+      <rect x="30.5" y="42" width="3" height="5" fill="black"/>
+    </mask>
+  </defs>
+  
+  <!-- Left piece of menu bar (thinner and rounded top/bottom) -->
+  <path d="M 0 30 
+           C 0 27 3 24 6 24 
+           L 14 24 
+           L 14 42 
+           L 6 42 
+           C 3 42 0 39 0 36 
+           Z" 
+        fill="black" mask="url(#holes)"/>
+  
+  <!-- Right piece of menu bar (thinner and rounded top/bottom) -->  
+  <path d="M 50 24 
+           L 58 24 
+           C 61 24 64 27 64 30 
+           L 64 36 
+           C 64 39 61 42 58 42 
+           L 50 42 
+           Z" 
+        fill="black" mask="url(#holes)"/>
+  
+  <!-- Middle piece of menu bar (through shackle, thinner) -->
+  <rect x="24" y="24" width="16" height="4" fill="black"/>
+  
+  <!-- Lock body (square and boxier) -->
+  <rect x="16" y="30" width="32" height="24" fill="black" mask="url(#holes)"/>
+  
+  <!-- Lock shackle (thicker and boxier) -->
+  <path d="M 16 30 
+           L 16 20 
+           C 16 12 22 6 32 6 
+           C 42 6 48 12 48 20 
+           L 48 30 
+           L 42 30 
+           L 42 20 
+           C 42 15 38 11 32 11 
+           C 26 11 22 15 22 20 
+           L 22 30 
+           Z" 
+        fill="black"/>
+</svg>
